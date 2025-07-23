@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/0/104b8bb1adca42e394a6c9ffefd487fc/artifacts
+end_time: 1753248865580
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: 104b8bb1adca42e394a6c9ffefd487fc
+run_name: bouncy-crow-64
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1753248854708
+status: 4
+tags: []
+user_id: deepi
